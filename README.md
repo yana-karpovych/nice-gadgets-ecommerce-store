@@ -1,8 +1,11 @@
-# Nice Gadgets
+# Nice Gadgets Store
 
-Nice Gadgets is a React + TypeScript e-commerce project built as a Mate Academy group project.
+Nice Gadgets is a React + TypeScript e-commerce web application built as a Mate Academy group project.
+It simulates an online store for mobile phones, tablets, and accessories.
 
-### Links
+The application includes product catalog, product details, cart functionality, and navigation between pages.
+
+## Links
 
 Design: [Figma link](https://www.figma.com/design/xMK2Dy0mfBbJJSNctmOuLW/Phone-catalog--V2--Rounded-Style-1?node-id=0-1&p=f)
 
@@ -10,12 +13,42 @@ Demo: [deployed site link](https://nice-gadgets-store.netlify.app/)
 
 API: [API link](https://mate-phone-catalog-api.onrender.com/)
 
+## Technologies Used
+
+Core
+React
+- TypeScript
+- Vite
+
+Routing
+- React Router
+
+State Management
+- Context API
+- Custom Hooks
+
+UI / UX
+- SCSS
+- Base UI
+- Swiper
+- Leaflet
+
+Data / API
+- Fetch API
+- Local Storage
+
+Development & Tooling
+- ESLint
+- Prettier
+- Husky
+- lint-staged
+
 ## Getting Started
 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/mate-group-project/nice-gadgets.git
+git clone https://github.com/yana-karpovych/nice-gadgets-ecommerce-store.git
 cd nice-gadgets
 ```
 
@@ -33,59 +66,26 @@ npm run dev
 
 The app will be available at: http://localhost:5173
 
-### Technologies
+## Features
 
-- React
-- TypeScript
-- Vite
-- React Router
-- SCSS
-- Base UI
-- ESLint
-- Prettier
-- Husky
-- lint-staged
+Product Discovery
+- Product catalog with filtering, sorting, and pagination
+- Product search
+- Product details page
 
-# Project Workflow
+Shopping Experience
+- Shopping cart
+- Favorites list
+- Order history
+- User account page
 
-1. Create a new branch from main.
+UI / UX Experience
+- Image sliders and banners
+- Responsive design
+- Dark/Light theme
 
-2. Work on your task in a separate branch.
+Location & Maps
+- Interactive map with store locations
 
-3. Run fixes before creating a Pull Request:
-
-```bash
-npm run fix-style
-```
-
-4. Create a Pull Request.
-5. Request a review.
-6. Merge only after approval.
-
-## Team Agreements
-
-Do not push directly to main or main.
-
-Use shared components from shared/components when possible.
-
-Use the shared Icon component for icons.
-
-Keep Pull Requests small and focused.
-
-If something is unclear — ask in the team chat.
-
-If a task may block someone else — let the team know.
-
-## Team
-
-Tetiana Linska
-
-Yana Karpovych
-
-Roman Lysunets
-
-Yevhenii Olkhovskyi
-
-Andrii Stetsula
-
-Bohdan Mykhailenko
+Localization
+- Multilanguage support
